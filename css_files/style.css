@@ -1,0 +1,987 @@
+* {
+    padding: 0;
+    margin: 0;
+
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+body {
+    background-color: rgba(118, 195, 214, 0.308);
+}
+
+.top {
+    position: fixed;
+    z-index: 999;
+    justify-content: center;
+    color: white;
+    display: flex;
+    gap: 40px;
+    padding: 10px;
+    height: 65px;
+    width: 100vw;
+    background-color: rgb(245, 69, 5);
+}
+
+.nav ul {
+    gap: 10px;
+    display: flex;
+    position: relative;
+    bottom: 10px;
+}
+
+.nav ul li {
+    cursor: pointer;
+    bottom: 20px;
+    position: relative;
+    padding: 10px;
+    font-weight: 400;
+    list-style-type: none;
+
+}
+
+ul img {
+    width: 30px;
+    height: 30px;
+}
+
+.left-corner {
+    bottom: 7px;
+    position: relative;
+    gap: 2em;
+    display: flex;
+}
+
+.me img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    top: 3px;
+    position: relative;
+}
+
+.me select {
+    outline: none;
+    left: 3px;
+    bottom: 4px;
+    position: relative;
+    font-weight: 600;
+    font-size: medium;
+    color: white;
+    border: none;
+    background-color: transparent;
+}
+
+.switch img {
+    top: 5px;
+    width: 30px;
+    height: 30px;
+    position: relative;
+    left: 20px;
+
+}
+
+.switch select {
+    outline: none;
+    font-weight: 600;
+    font-size: medium;
+    color: white;
+    border: none;
+    background-color: transparent;
+}
+
+.refresher button {
+    border: none;
+    font-size: medium;
+    color: orangered;
+    background-color: white;
+    width: 180px;
+    top: 20px;
+    position: relative;
+    border-radius: 50px;
+    height: 27px;
+}
+
+.Network {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+
+.icon {
+
+    width: 25px;
+    position: relative;
+    left: 17px;
+    top: 10px;
+    font-size: small;
+    background-color: rgb(62, 142, 247);
+    display: flex;
+    margin: 5px;
+    border-radius: 5px;
+    text-align: center;
+    flex-direction: column;
+    font-weight: 700;
+
+}
+
+.Network img {
+    height: 20px;
+    width: 20px;
+    z-index: 2;
+
+}
+
+.search-box {
+    padding: 10px;
+}
+
+.search-box img {
+    top: 13px;
+    right: 15.1em;
+    position: relative;
+    font-size: large;
+    font-weight: bold;
+    width: 20px;
+    height: 20px;
+}
+
+.search-box input {
+    outline: none;
+    height: 27px;
+    border: none;
+    border-radius: 5px;
+    width: 280px;
+    position: relative;
+    top: 10px;
+}
+
+
+
+/*----------- BODY ---------*/
+
+.container {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    margin-left: 2px;
+    justify-content: space-around;
+
+}
+
+.all {
+    gap: 30px;
+    top: 4.5em;
+    position: relative;
+    display: flex;
+}
+
+.first {
+
+    padding: 10px 30px;
+    height: 60em;
+    width: 260px;
+    background-color: transparent;
+}
+
+.first span {
+    position: relative;
+    bottom: 2.7em;
+    left: 3.4em;
+    font-size: large;
+    font-weight: bold;
+}
+
+.second,
+.third {
+    height: 5em;
+    width: 510px;
+    background-color: transparent;
+}
+
+.second {
+    height: 60em;
+    width: 510px;
+    background-color: transparent;
+}
+
+/*============= First ============*/
+
+i img {
+    bottom: 6.7em;
+    left: 3em;
+    border-radius: 10px;
+    background-color: rgb(0, 153, 255);
+    position: relative;
+    width: 20px;
+    height: 20px;
+}
+
+.first #banner {
+    bottom: 10px;
+    position: relative;
+    width: 220px;
+    height: 60px;
+}
+
+.first #profile {
+    left: 4.5em;
+    bottom: 2.5em;
+    position: relative;
+    width: 70px;
+    height: 70px;
+    border-radius: 100px;
+}
+
+.message img {
+    border-radius: 10px;
+    background-color: transparent;
+    height: 20px;
+    width: 20px;
+    bottom: 1.5em;
+    left: 0.2em;
+    position: relative;
+}
+
+.first small {
+    left: 1.5em;
+    bottom: 2.6em;
+    position: relative;
+    font-weight: 500;
+    color: black;
+}
+
+.first .add-head {
+    position: relative;
+    bottom: 2.3em;
+    left: 3em;
+    font-size: medium;
+    font-weight: 500;
+    color: rgb(2, 178, 248);
+
+}
+
+table {
+    margin-top: -25px;
+    width: 250px;
+}
+
+tr td img {
+    width: 20px;
+    height: 20px;
+}
+
+table tr td {
+
+    padding: 5px;
+}
+
+tr td .num {
+    color: rgb(2, 178, 248);
+}
+
+.txt h3 {
+    margin-bottom: 40px;
+    margin-top: 16px;
+    text-align: center;
+}
+
+.pcs img {
+    width: 220px;
+    height: 40px;
+}
+
+.airtel img {
+    background-color: white;
+    bottom: 2em;
+    position: relative;
+    width: 70px;
+    height: 40px;
+}
+
+.airtel-text h3 {
+    color: rgb(2, 178, 248);
+    position: relative;
+    bottom: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.tablee table {
+    margin-top: -25px;
+    width: 255px;
+}
+
+.pro-text {
+    margin-top: 2em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+
+/*============= Second ============*/
+
+
+.second .top-head {
+    gap: 24em;
+    padding: 10px;
+    display: flex;
+    width: 510px;
+    height: 50px;
+    background-color: white;
+    border-radius: 2px;
+}
+
+.top-head img {
+    width: 25px;
+    height: 25px;
+}
+
+.box-two {
+    border-radius: 2px;
+    margin-top: 10px;
+    height: 110px;
+    width: 510px;
+    background-color: white;
+}
+
+.prof-box {
+    padding: 10px 20px;
+    gap: 1.4em;
+    display: flex;
+}
+
+.prof-box p {
+    color: rgb(189, 185, 185);
+    font-weight: 500;
+}
+
+.prof-box img {
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+}
+
+.followers {
+    top: -6px;
+    left: 4.5em;
+    position: relative;
+    gap: 5px;
+    display: flex;
+}
+
+.followers img {
+    width: 17px;
+    height: 17px;
+}
+
+.followers .drop {
+    width: 33px;
+    height: 33px;
+    position: relative;
+    bottom: 8px;
+    right: 10px;
+}
+
+.followers span {
+    bottom: 4px;
+    position: relative;
+    font-weight: 600;
+    color: rgb(2, 178, 248);
+}
+
+.box-two hr {
+    border: none;
+    bottom: 13px;
+    left: 4.5em;
+    position: relative;
+    height: 1px;
+    background-color: rgba(128, 127, 127, 0.795);
+    width: 360px;
+
+
+}
+
+.boxx .next img{
+    padding: 4px;
+    border-radius: 10px;
+    bottom: 6.5em;
+    left: 5em;
+    position: relative;
+    background-color:rgb(218, 218, 218);
+    transform: scale(1);
+    height: 17px;
+    width: 17px;
+}
+
+.parent {
+    position: relative;
+    left: 4.4em;
+    gap: 20px;
+    display: flex;
+}
+
+.child {
+    left: -5px;
+    bottom: 10px;
+    position: relative;
+}
+
+
+.pc img {
+    bottom: 7px;
+    position: relative;
+    width: 20px;
+    height: 20px;
+}
+
+.child #pcs {
+    position: relative;
+    bottom: 7px;
+    width: 19px;
+    height: 19px;
+}
+
+.child #down {
+    width: 30px;
+    height: 30px;
+}
+
+.child span {
+    bottom: 10px;
+    position: relative;
+    color: rgb(3, 191, 248);
+    font-weight: 500;
+    font-size: medium;
+}
+
+.btn {
+    position: relative;
+    right: 1em;
+}
+
+.btn button {
+    background-color: rgb(3, 191, 248);
+    color: white;
+    font-weight: 600;
+    font-size: large;
+    width: 120px;
+    border-radius: 20px;
+    border: none;
+    position: relative;
+    bottom: 5px;
+    left: -5px;
+}
+
+.btn span {
+    position: relative;
+    bottom: 5px;
+    color: rgb(3, 191, 248);
+    font-size: large;
+    font-weight: 700;
+}
+
+.boxes {
+    padding: 20px 0px;
+    display: flex;
+    gap: 10px;
+}
+
+.boxx {
+    display: flex;
+    flex-direction: column;
+    padding: 4px 0px;
+
+    align-items: center;
+    border-radius: 2px;
+    background-color: white;
+    width: 163px;
+    height: 200px;
+}
+
+.boxx img {
+
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+}
+
+.words span {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 17px;
+    font-weight: 600;
+}
+
+.top-icon img {
+    bottom: 30px;
+    left: 3.5em;
+    width: 25px;
+    height: 25px;
+    position: relative;
+}
+
+.top-icon .coin {
+    bottom: 30px;
+    left: 2.2em;
+    width: 25px;
+    height: 25px;
+    position: relative;
+}
+
+.words h5 {
+    font-size: x-small;
+}
+
+.words p {
+    font-size: small;
+}
+
+.words {
+    padding: 2px;
+    line-height: 20px;
+    bottom: 2em;
+    position: relative;
+}
+
+.boxx button {
+    background-color: rgb(3, 191, 248);
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    padding: 5px;
+    width: 120px;
+    position: relative;
+    top: -20px;
+}
+
+.full-box {
+    background-color: white;
+    width: 510px;
+    height: 200px;
+    padding: 18px;
+    border-radius: 3px;
+
+}
+
+.top-full input {
+
+    background-color: rgb(3, 211, 248);
+    height: 23px;
+    width: 200px;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    top: 2em;
+}
+
+.top-full {
+    display: flex;
+    gap: 19em;
+}
+
+.add-follower span {
+    bottom: 40px;
+    font-size: small;
+    position: relative;
+}
+
+.add-follower img {
+    position: relative;
+    right: 25px;
+    bottom: 12px;
+}
+
+.tables {
+    bottom: 6.5em;
+    position: relative;
+    display: flex;
+    gap: 10px;
+    left: 4em;
+}
+
+.tables .table1 {
+
+    width: 190px;
+    height: 60px;
+}
+
+.table1 tr td {
+    line-height: 10px;
+    font-size: small;
+}
+
+.table2 th {
+    color: brown;
+    position: relative;
+    bottom: 10px;
+    font-weight: 400;
+}
+
+.table2 tr td {
+    bottom: 25px;
+    position: relative;
+    text-align: center;
+    line-height: 10px;
+    font-size: small;
+}
+
+.hr-line hr {
+    left: 1.2em;
+    bottom: 5em;
+    position: relative;
+    width: 470px;
+}
+
+.all-flex {
+    padding: 5px 60px;
+    display: flex;
+    gap: 6em;
+    left: 2em;
+    float: right;
+    bottom: 5em;
+    position: relative;
+}
+
+.one img {
+    width: 20px;
+    height: 20px;
+}
+
+.all-icons {
+
+    position: relative;
+    display: flex;
+    gap: 10px;
+}
+
+.one span {
+    font-weight: 500;
+    bottom: 6px;
+    position: relative;
+    font-size: small;
+}
+
+
+
+
+
+
+
+
+.second-box {
+    background-color: white;
+    width: 510px;
+    height: 200px;
+    padding: 18px;
+    position: relative;
+    bottom: 4.2em;
+    display: flex;
+    gap: 2em;
+    border-radius: 3px;
+
+
+}
+
+.tree img {
+    top: 10px;
+    position: relative;
+    width: 40px;
+    height: 40px;
+}
+
+.flex-icon {
+    gap: 11em;
+    display: flex;
+}
+
+.fund img {
+    position: relative;
+    left: 7em;
+    bottom: 21px;
+}
+
+.follow-add span {
+    font-weight: 500;
+    position: relative;
+    bottom: 7px;
+}
+
+.all-tables .table1 {
+    bottom: 84px;
+    left: 2em;
+    position: relative;
+    width: 280px;
+    height: 60px;
+}
+
+.all-tables .table1 tr td {
+    line-height: 10px;
+    font-size: small;
+}
+
+
+.all-tables .table2 th {
+    color: brown;
+    position: relative;
+    bottom: 10px;
+    font-weight: 400;
+}
+
+.all-tables .table2 tr td {
+    bottom: 25px;
+    width: 100px;
+    position: relative;
+    text-align: center;
+    line-height: 10px;
+    font-size: small;
+}
+
+.all-tables .table2 {
+    position: relative;
+    bottom: 80px;
+    width: 110px;
+
+}
+
+
+
+
+
+
+.hr-line2 hr {
+    left: 1.2em;
+    bottom: 9.8em;
+    position: relative;
+    width: 470px;
+}
+
+.all-flex2 {
+    padding: 5px 60px;
+    display: flex;
+    gap: 6em;
+    left: 2em;
+    float: right;
+    bottom: 9.3em;
+    position: relative;
+}
+
+.one2 img {
+    width: 20px;
+    height: 20px;
+}
+
+.all-icons2 {
+
+    position: relative;
+    display: flex;
+    gap: 10px;
+}
+
+.one2 span {
+    font-weight: 500;
+    bottom: 6px;
+    position: relative;
+    font-size: small;
+}
+
+
+
+/*============= Third ============*/
+
+
+.third-box1 {
+    gap: 10px;
+    display: flex;
+    height: 200px;
+    width: 510px;
+    background-color: transparent;
+}
+
+.right-side {
+    background-color: white;
+    width: 250px;
+    border-radius: 3px;
+    height: 200px;
+}
+
+.left-top,
+.left-down {
+    background-color: white;
+    width: 260px;
+    height: 90px;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+.third-box1 .combine {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.third-box2 {
+    margin-top: 10px;
+    background-color: white;
+    height: 140px;
+    width: 510px;
+}
+
+.right-side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.right-side img {
+    bottom: 3.8em;
+    position: relative;
+    width: 170px;
+    height: 140px;
+}
+
+.profile img {
+    margin-top: 9px;
+    position: sticky;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.right-side p {
+    color: brown;
+    font-family: cursive;
+    bottom: 5.7em;
+    position: relative;
+    font-size: small;
+}
+
+.top-side {
+    
+    padding: 5px;
+    background-color: rgb(1, 151, 197);
+    height: 35px;
+    width: 260px;
+    right: 5px;
+    bottom: 5px;
+    border-top-left-radius:3px ;
+    border-top-right-radius: 3px;
+    position: relative;
+}
+
+.top-side img{
+    left: 3em;
+    bottom: 5px;
+    position: relative;
+    width: 30px;
+    height: 30px;
+}
+
+.top-side span{
+    color: white;
+    left: 3em;
+    bottom: 15px;
+    position: relative;
+    font-weight: 700;
+}
+
+.left-top p{
+    font-size: 14px;
+}
+
+.left-top small{
+    bottom: 4px;
+    position: relative;
+}
+
+.left-down img{
+    bottom: 6px;
+    right: 5px;
+    position: relative;
+    width: 260px;
+    height: 100px;
+}
+
+.the-parent{
+    gap: 1em;
+    padding: 10px;
+    display: flex;
+
+}
+
+.the-parent .photo img{
+    width: 50px;
+    height: 50px;
+}
+
+.text ul{
+    font-weight: 500;
+    list-style: none;
+}
+.cancel img{
+    margin-top: 10px;
+    left: 3em;
+    position: relative;
+    width: 12px;
+    height: 12px;
+}
+
+.left-content .table2{
+    height: 80px;
+    position: relative;
+    top: 1.9em;
+    left: 1em;
+}
+.star img{
+    border-radius: 5px;
+    padding: 3px;
+    background-color: rgba(153, 54, 54, 0.349);
+    top: 7px;
+    position: relative;
+    width: 40px;
+    height: 40px;
+}
+.left-content{
+   
+    display: flex;
+    float:right;
+}
+
+
+.last{
+    margin-top: 10px;
+    background-color: white;
+    height:465px;
+    width: 510px;
+    line-height: 12px;
+}
+
+.last h3{
+   
+    font-size: small;
+    padding: 20px 20px;
+}
+.last small{
+    padding: 20px 30px;
+}
+#txt{
+    position: relative;
+    bottom: 1.4em;
+}
+.last table{
+    bottom: 1em;
+    left: 3em;
+    position: relative;
+    width: 440px;
+}
+
+.last table tr td{
+    font-size: small;
+}
